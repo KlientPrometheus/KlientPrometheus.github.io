@@ -1,0 +1,9 @@
+$dokka.format:html-v1
+$dokka.linkExtension:html
+
+module:core
+io.github.klient.prometheus.core
+module:http
+io.github.klient.prometheus.http
+module:ktor
+io.github.klient.prometheus.ktor

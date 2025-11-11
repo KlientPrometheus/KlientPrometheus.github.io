@@ -1,0 +1,114 @@
+<!doctype html>
+<html class="no-js">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" charset="UTF-8">
+    <title>installPrometheusMetrics</title>
+<link href="../../images/logo-icon.svg" rel="icon" type="image/svg">    <script>var pathToRoot = "../../";</script>
+    <script>document.documentElement.classList.replace("no-js","js");</script>
+    <script>const storage = localStorage.getItem("dokka-dark-mode")
+    if (storage == null) {
+        const osDarkSchemePreferred = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches
+        if (osDarkSchemePreferred === true) {
+            document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+    } else {
+        const savedDarkMode = JSON.parse(storage)
+        if(savedDarkMode === true) {
+            document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+    }
+    </script>
+<script type="text/javascript" src="https://unpkg.com/kotlin-playground@1/dist/playground.min.js" async></script>
+<script type="text/javascript" src="../../scripts/sourceset_dependencies.js" async></script>
+<link href="../../styles/style.css" rel="Stylesheet">
+<link href="../../styles/main.css" rel="Stylesheet">
+<link href="../../styles/prism.css" rel="Stylesheet">
+<link href="../../styles/logo-styles.css" rel="Stylesheet">
+<link href="../../styles/font-jb-sans-auto.css" rel="Stylesheet">
+<link href="../../ui-kit/ui-kit.min.css" rel="Stylesheet">
+<script type="text/javascript" src="../../scripts/clipboard.js" async></script>
+<script type="text/javascript" src="../../scripts/navigation-loader.js" async></script>
+<script type="text/javascript" src="../../scripts/platform-content-handler.js" async></script>
+<script type="text/javascript" src="../../scripts/main.js" defer></script>
+<script type="text/javascript" src="../../scripts/prism.js" async></script>
+<script type="text/javascript" src="../../ui-kit/ui-kit.min.js" defer></script>
+<script type="text/javascript" src="../../scripts/symbol-parameters-wrapper_deferred.js" defer></script></head>
+<body>
+    <div class="root">
+    <nav class="navigation theme-dark" id="navigation-wrapper">
+<a class="library-name--link" href="../../index.html">
+                    prometheus-kotlin-client
+            </a>        <button class="navigation-controls--btn navigation-controls--btn_toc ui-kit_mobile-only" id="toc-toggle" type="button">Toggle table of contents
+        </button>
+        <div class="navigation-controls--break ui-kit_mobile-only"></div>
+        <div class="library-version" id="library-version">
+        </div>
+        <div class="navigation-controls">
+        <div class="filter-section filter-section_loading" id="filter-section">
+                <button class="platform-tag platform-selector jvm-like" data-active="" data-filter=":ktor:dokkaHtmlPartial/main">jvm</button>
+            <div class="dropdown filter-section--dropdown" data-role="dropdown" id="filter-section-dropdown">
+                <button class="button button_dropdown filter-section--dropdown-toggle" role="combobox" data-role="dropdown-toggle" aria-controls="platform-tags-listbox" aria-haspopup="listbox" aria-expanded="false" aria-label="Toggle source sets"></button>
+                <ul role="listbox" id="platform-tags-listbox" class="dropdown--list" data-role="dropdown-listbox">
+                    <div class="dropdown--header"><span>Platform filter</span>
+                        <button class="button" data-role="dropdown-toggle" aria-label="Close platform filter">
+                            <i class="ui-kit-icon ui-kit-icon_cross"></i>
+                        </button>
+                    </div>
+                        <li role="option" class="dropdown--option platform-selector-option jvm-like" tabindex="0">
+                            <label class="checkbox">
+                                <input type="checkbox" class="checkbox--input" id=":ktor:dokkaHtmlPartial/main" data-filter=":ktor:dokkaHtmlPartial/main">
+                                <span class="checkbox--icon"></span>
+                                jvm
+                            </label>
+                        </li>
+                </ul>
+                <div class="dropdown--overlay"></div>
+            </div>
+        </div>
+            <button class="navigation-controls--btn navigation-controls--btn_theme" id="theme-toggle-button" type="button">Switch theme
+            </button>
+            <div class="navigation-controls--btn navigation-controls--btn_search" id="searchBar" role="button">Search in
+                API
+            </div>
+        </div>
+    </nav>
+        <div id="container">
+            <div class="sidebar" id="leftColumn">
+                <div class="dropdown theme-dark_mobile" data-role="dropdown" id="toc-dropdown">
+                    <ul role="listbox" id="toc-listbox" class="dropdown--list dropdown--list_toc-list" data-role="dropdown-listbox">
+                        <div class="dropdown--header">
+                            <span>
+                                    prometheus-kotlin-client
+                            </span>
+                            <button class="button" data-role="dropdown-toggle" aria-label="Close table of contents">
+                                <i class="ui-kit-icon ui-kit-icon_cross"></i>
+                            </button>
+                        </div>
+                        <div class="sidebar--inner" id="sideMenu"></div>
+                    </ul>
+                    <div class="dropdown--overlay"></div>
+                </div>
+            </div>
+            <div id="main">
+<div class="main-content" data-page-type="member" id="content" pageids="ktor::io.github.klient.prometheus.ktor//installPrometheusMetrics/io.ktor.server.application.Application#io.github.klient.prometheus.core.PrometheusExporter#kotlin.Function1[io.github.klient.prometheus.ktor.PrometheusConfig,kotlin.Unit]/PointingToDeclaration//-367768708">
+  <div class="breadcrumbs"><a href="../index.html">ktor</a><span class="delimiter">/</span><a href="index.html">io.github.klient.prometheus.ktor</a><span class="delimiter">/</span><span class="current">installPrometheusMetrics</span></div>
+  <div class="cover ">
+    <h1 class="cover"><span>install</span><wbr><span>Prometheus</span><wbr><span><span>Metrics</span></span></h1>
+  </div>
+  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":ktor:dokkaHtmlPartial/main"><div class="symbol monospace"><span class="token keyword">fun </span><span data-unresolved-link="io.ktor.server.application/Application///PointingToDeclaration/">Application</span><span class="token punctuation">.</span><a href="install-prometheus-metrics.html"><span class="token function">installPrometheusMetrics</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">exporter<span class="token operator">: </span><a href="../../core/io.github.klient.prometheus.core/-prometheus-exporter/index.html">PrometheusExporter</a><span class="token operator"> = </span>PrometheusExporter()<span class="token punctuation">, </span></span><span class="parameter ">configure<span class="token operator">: </span><a href="-prometheus-config/index.html">PrometheusConfig</a><span class="token punctuation">.</span><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator"> -&gt; </span><a href="https://kotlinlang.org/api/core/kotlin-stdlib/kotlin/-unit/index.html">Unit</a><span class="token operator"> = </span>{}</span></span><span class="token punctuation">)</span></div><p class="paragraph">Installs Prometheus metrics collection into the Ktor <span data-unresolved-link="io.ktor.server.application/Application///PointingToDeclaration/">Application</span>.</p><p class="paragraph">This function sets up instrumentation to collect HTTP request metrics and exposes them via a configurable HTTP endpoint for Prometheus to scrape.</p><p class="paragraph"><strong>Metrics collected:</strong></p><ul><li><p class="paragraph"><code class="lang-kotlin">http_requests_total{method, path}</code>: total count of all HTTP requests received</p></li><li><p class="paragraph"><code class="lang-kotlin">http_requests_errors_total{method, status_code, path}</code>: total count of HTTP error responses (status 400-500)</p></li><li><p class="paragraph"><code class="lang-kotlin">http_exceptions_total{method, path, exception_class}</code>: total count of exceptions thrown during request handling</p></li></ul><p class="paragraph"><strong>Endpoint:</strong></p><ul><li><p class="paragraph">Exposes metrics at the path specified in <a href="-prometheus-config/metrics-path.html">PrometheusConfig.metricsPath</a> (default <code class="lang-kotlin">/metrics</code>).</p></li></ul><h4 class="">Parameters</h4><div class="table"><div class="table-row" data-filterable-current=":ktor:dokkaHtmlPartial/main" data-filterable-set=":ktor:dokkaHtmlPartial/main"><div class="main-subrow keyValue "><div class=""><span class="inline-flex"><div><u><span><span>exporter</span></span></u></div></span></div><div><div class="title"><p class="paragraph">Optional <a href="../../core/io.github.klient.prometheus.core/-prometheus-exporter/index.html">PrometheusExporter</a> instance to use for metrics registration and scraping. Defaults to a new exporter with the default collector registry.</p></div></div></div></div><div class="table-row" data-filterable-current=":ktor:dokkaHtmlPartial/main" data-filterable-set=":ktor:dokkaHtmlPartial/main"><div class="main-subrow keyValue "><div class=""><span class="inline-flex"><div><u><span><span>configure</span></span></u></div></span></div><div><div class="title"><p class="paragraph">Lambda to configure <a href="-prometheus-config/index.html">PrometheusConfig</a> options such as endpoint path and exposure.</p></div></div></div></div></div></div></div>
+</div>
+    <div class="footer">
+        <a href="#content" id="go-to-top-link" class="footer--button footer--button_go-to-top"></a>
+        <span>© 2025 Copyright</span>
+        <span class="pull-right">
+            <span>Generated by </span>
+            <a class="footer--link footer--link_external" href="https://github.com/Kotlin/dokka">
+                <span>dokka</span>
+            </a>
+        </span>
+    </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
